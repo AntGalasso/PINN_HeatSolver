@@ -1,4 +1,4 @@
-# PINN HeatSolver
+# PINN HeatSolver - https://github.com/AntGalasso/PINN_HeatSolver/
 
 A modular, well-documented PyTorch framework for solving the **1D Heat Equation** using **Physics-Informed Neural Networks (PINNs)**.
 
